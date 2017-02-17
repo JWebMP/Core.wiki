@@ -1,5 +1,5 @@
 [Environment Prep](https://github.com/GedMarc/JWebSwing/wiki/Environment-Preperations)
-* Netbeans
+* [Netbeans](https://github.com/GedMarc/JWebSwing/wiki/Working-In-Netbeans)
 * Eclipse
 * IntelliJ
 
