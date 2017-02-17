@@ -1,4 +1,4 @@
-[My First Website](https://github.com/GedMarc/JWebSwing/wiki/Bindings)
+[My First Website](https://github.com/GedMarc/JWebSwing/wiki/My-First-Website)
 * Basic Structure
 * Code Explanation
 
