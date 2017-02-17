@@ -11,7 +11,8 @@ Initially driven as a single-page language, it became very apparent for offline 
 
 The Cordovify plugin achieves this by using HTML 5 caching, and local-storage or session-storage based queued transactions ensuring that whatever your mobile development need is, you won't have any problem.
 
-The framework itself has been changed from 0.9Beta to ship with no plugins and provides the core framework only for generating pages.
+The framework itself has been changed from 0.9Beta to ship with no plugins and provides the core framework only.  
+You will need to [download any additional plugins](https://sourceforge.net/projects/jwebswing/files/plugins/). It just seemed to make more sense  
 
 Components are easily developed, and you can view the YouTube videos for specific step by step instructions.
 There are currently over 35 plugins growing daily
