@@ -5,6 +5,8 @@ JWebSwing is an open-source Web UI Framework that allows for single-language dev
 The framework ensures that any portion of the HTML,CSS, or JS generated is always modifiable, and removes the requirement (if necessary) for ever using these languages again.
 
 Being completely driven as a plug-n-play framework, all and any functionality can be easily added in, and with the cross-archive reference technique, you can bind from any custom components you develop.
+
+#[Download Today!](https://sourceforge.net/projects/jwebswing/files/)
 ***
 
 Initially driven as a single-page language, it became very apparent for offline mobile applications that multiple-page implementation must be available. 
