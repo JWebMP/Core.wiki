@@ -50,9 +50,9 @@ b.	When managed with an external injector (such as WELD or CDI) these apply sing
 c.	Don’t worry, you’ll get a nice error message if you forget to do this  
 2. 	The URL provided is in relation to the context of the war file  
 a.	If your context is specified as abc, and the url is cba the visiting address is  
-i.	http://<server>/abc/cba  
+i.	    http://\<server\>/abc/cba  
 b.	To map to the same address as your context use “/”  
-i.	http://<server>/abc/  
+i.	    http://\<server\>/abc/  
 c.	All URL’s can be appended with query parameters  
 d.	If you’re specifying custom servlets, remember to append the query regular expression  
 i.	A protected variable “QueryParametersRegex” is available from any GuiceSiteBinder  
