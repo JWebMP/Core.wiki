@@ -10,8 +10,6 @@ This page will detail how to create your first website from scratch, using the c
 * Step 2 – Annotate with @Singleton
 * Step 3 – Override the two required methods, getUrl, and getPage
 
-### You do not need any configuration files for any web server, or EE server in any regard. 
-The framework is intended as a code only implementation.
 
 ***
 
@@ -36,6 +34,13 @@ The code should look something like the below
 ```
 
 At this point you are ready to run your application and produce a blank page.
+
+### You do not need any configuration files for any web server, or EE server in any regard, the application will run.
+The framework is intended as a code only implementation (although not restricted at all).   
+You can generate everything from any component (including the page) and output to a console if need be.
+
+# GREAT FOR TESTING and any automated distribution system
+
 
 # Code Explanation
 
