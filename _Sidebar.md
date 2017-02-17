@@ -19,6 +19,12 @@
 * Serialize to JSON
 * Deserialize from JSON
 
-[Plugins Wiki]()
-* Bootstrap Plugin
+[Create My First Plugin]()
+* The Page Configurator
+* HTML Only
+* HTML with JS
+* HTML with JS and CSS
+* HTML with Angular, JS, and CSS
+* HTML with All, and a custom servlet
+* A Complete Plugin 
 
