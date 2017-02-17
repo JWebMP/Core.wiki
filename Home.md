@@ -16,8 +16,8 @@ The Cordovify plugin achieves this by using HTML 5 caching, and local-storage or
 The framework itself has been changed from 0.9Beta to ship with no plugins and provides the core framework only.  
 You will need to [download any additional plugins](https://sourceforge.net/projects/jwebswing/files/plugins/). It just seemed to make more sense  
 
-Components are easily developed, and you can view the YouTube videos for specific step by step instructions.
-There are currently over 35 plugins growing daily
+Components are easily developed, and you can view the YouTube videos for specific step by step instructions.  
+
 ***
 
 Supporting Cordova/PhoneGap (Via the Cordovify Plugin), you can instantly transform your web application into a mobile friendly development environment, where what you see, is truly what you get, everytime.
